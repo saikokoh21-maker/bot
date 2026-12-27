@@ -97,8 +97,8 @@ client.on('guildMemberAdd', async member => {
 
     const embedBienvenida = new EmbedBuilder()
         .setColor('#5865F2') 
-        .setDescription(`**Ha ingresado un nuevo pendejo**\n\n**/skokka**\nvc ㅤㅤㅤㅤActivos **<#1550339180465225809> <#1550326588988719135> **\nDisfruta el server\n\n<@${member.id}> <:13858858839446651201:1550357915641053235>`)
-        .setImage('https://cdn.discordapp.com/attachments/1550326588988719138/1550357314031321200/file_00000000611c820eaeff89f84ce2add0.png?ex=6aae0a43&is=6aacb8c3&hm=229785e046ba2d63c1a4a8282aaadddffa490d442f1dd5101bd6b0915d29f3d5&'); 
+        .setDescription(`**Ha ingresado un nuevo pendejo**\n\n**/skokka**\n ㅤㅤㅤㅤ **<#1586163037298237554> <#1586163535384285225> **\nDisfruta el server\n\n<@${member.id}> <:emoji_12:1586581636869259447> <:a_white:1586581696369660125>`)
+        .setImage('https://cdn.discordapp.com/attachments/1586234717584232479/1586580758846513232/IMG_2475.9d1f021a-1.png?ex=6b31d1fa&is=6b30807a&hm=1a4a359ef7f90f1bcc564147f412b573237baba6be2894dafbae84d2997fd9be&'); 
 
     canalBienvenida.send({ embeds: [embedBienvenida] }).catch(console.error);
 });
